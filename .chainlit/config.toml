@@ -1,0 +1,41 @@
+[project]
+user_env = []
+session_timeout = 3600
+user_session_timeout = 1296000
+cache = false
+allow_origins = ["*"]
+
+[features]
+unsafe_allow_html = false
+latex = false
+user_message_autoscroll = true
+auto_tag_thread = true
+edit_message = true
+
+[features.spontaneous_file_upload]
+enabled = true
+accept = ["*/*"]
+max_files = 20
+max_size_mb = 500
+
+[features.audio]
+enabled = true
+sample_rate = 24000
+
+[features.mcp.sse]
+enabled = true
+
+[features.mcp.stdio]
+enabled = true
+allowed_executables = ["npx", "uvx"]
+
+[UI]
+name = "Legal Knowledge Graph Assistant"
+cot = "tool_call"
+alert_style = "classic"
+custom_js = ""
+logo_file_url = "/public/legal_knowledge_graph_logo.svg?v=20260410_3"
+default_avatar_file_url = ""
+
+[meta]
+generated_by = "2.11.0"

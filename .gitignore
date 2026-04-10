@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.chainlit/translations/
+.files/
+.runtime/
+*.log
+
+# Ignore Docs artifacts except core legal source files
+Docs/*
+!Docs/Companies Act, 2013.pdf
+!Docs/Companies Rules, 2014.pdf
+!Docs/Corporate Laws (Amendment) Act, 2026.pdf
