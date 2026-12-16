@@ -168,11 +168,3 @@ pytest -q
 python -m compileall app ingest app.py
 python scripts/ui_e2e_test.py
 ```
-
-## Assignment Alignment Summary
-
-1. Neo4j as primary legal representation: implemented
-2. Graph modeling with legal nodes and relationships: implemented
-3. Cypher-driven mandatory query types: implemented
-4. AI layer for natural language interpretation and grounded responses: implemented
-5. Traceable outputs with evidence from graph: implemented
